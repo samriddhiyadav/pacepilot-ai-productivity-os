@@ -1,0 +1,23 @@
+.
+|____ai_integration
+| |____habit_engine.py
+| |____scheduler.py
+| |____task_parser.py
+|____api.php
+|____assets
+| |____scripts.js
+| |____styles.css
+|____auth.php
+|____config.php
+|____dashboard.php
+|____docs
+| |____PacePilot.docx
+| |____schema.sql
+| |____seed.sql
+| |____structure.txt
+|____goals.php
+|____habits.php
+|____index.php
+|____media.php
+|____tasks.php
+|____settings.php
